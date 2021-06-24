@@ -20,3 +20,6 @@ Github repo -> See Moodle Git for Administrators for install. More details see t
 * Load the Applet. Variables which could be randomized or can be used for checking correctness, will be extracted automatically
 * Choose the fraction which goes with the boolean variable
 * Save the question and use it for your quiz
+
+## Examples
+There are 'How to' Examples in different languages. You can find it in the sidebar on the right.
