@@ -1,8 +1,8 @@
-##Beispiel: Finden eines Punktes im Koordinatensystem
+## Beispiel: Finden eines Punktes im Koordinatensystem
 
 Finden eines Punktes im Koordinatensystem für Schüler, die den Umgang mit natürlichen Zahlen kennen
 
-###In der GeoGebra Desktopanwendung und geogebra.org (Arbeitsblatt erstellen)
+### In der GeoGebra Desktopanwendung und geogebra.org (Arbeitsblatt erstellen)
 
 * Blenden Sie die Algebra-Ansicht aus, zeigen Sie das Gitter an, zeigen Sie nur die positive Richtung für die Achse an
 * Zoomen Sie hinein, so dass das Gitter einen Abstand von 0,5 hat
