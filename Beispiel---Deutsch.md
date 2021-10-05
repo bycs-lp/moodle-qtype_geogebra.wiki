@@ -29,7 +29,7 @@ Finden eines Punktes im Koordinatensystem für Schüler, die den Umgang mit nat�
 * Geben Sie im Eingabefeld 'URL oder ID des GeoGebra Worksheets' die URL der Datei ein, die Sie gerade auf geogebra.org hochgeladen haben. Alternativ ist auch kopieren und einfügen möglich
 * Klicken Sie auf 'Applet (neu) laden und anzeigen' -> das Applet wird angezeigt
 * Wählen Sie 'Ja' in der Dropdown-Liste 'Gibt es Variablen, die zufällig verändert werden sollen?'
-* Wenn Sie Glück haben, haben wir die richtigen Variablen gefunden, die für Sie randomisiert werden können, ansonsten geben Sie 'a,b' in die Eingabe 'Variablen die zufällig verändert werden sollen' ein
+* Wenn Sie Glück haben, haben werden die richtigen Variablen gefunden, die für Sie randomisiert werden können, ansonsten geben Sie 'a,b' in die Eingabe 'Variablen die zufällig verändert werden sollen' ein
 * Setzen Sie im Abschnitt Antworten die Variable 1 auf gelöst und den Grad auf 100%
 * Speichern Sie die Frage und zeigen Sie die Frage in der Vorschau an.
-* Verwenden Sie die Frage in einem Moodle-Quiz.
+* Verwenden Sie die Frage in einem Moodle-Quiz oder einer beliebigen anderen Aktivität, die die Questionbank unterstützt.
